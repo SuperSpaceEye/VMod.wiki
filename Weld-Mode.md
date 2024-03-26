@@ -1,0 +1,1 @@
+Weld Mode creates a Weld - a strong connection between two objects that fixes them in place relative to each other.
