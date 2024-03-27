@@ -1,5 +1,7 @@
 Hydraulics Mode - the same as Weld, but can extend and retract when given a signal with Simple Messager.
 
+#### DO NOT DESTROY A SHIP WITH AN EXTENDING/RETRACTING HYDRAULICS CONSTRAINT. IT _WILL_ CRASH PHYSICS THREAD
+
 #### Settings 
 * Compliance - Inverse of stiffness. The closer it's to zero, the more stiff it will be.
 * Max Force - The maximum force this constraint can tolerate before it breaks.
