@@ -1,4 +1,4 @@
-Weld Mode creates a Weld - a strong connection between two objects that fixes them in place relative to each other.
+Weld Mode - creates a strong connection between two objects that fixes them in place relative to each other.
 
 #### Settings
 * Compliance - Inverse of stiffness. The closer it's to zero, the more stiff it will be.
