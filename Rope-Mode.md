@@ -1,4 +1,4 @@
-Rope Mode creates a Rope.
+Rope Mode - creates a rope.
 
 #### Settings
 * Compliance - Inverse of stiffness. The closer it's to zero, the more stiff it will be.
