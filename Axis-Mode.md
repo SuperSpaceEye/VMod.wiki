@@ -1,4 +1,4 @@
-Axis Mode - an axis connection between objects that allows them to rotate freely on an axis.
+Axis Mode - creates an axis connection between objects that constrains their motion around an axis.
 
 #### Settings
 * Compliance - Inverse of stiffness. The closer it's to zero, the more stiff it will be.
