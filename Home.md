@@ -1,5 +1,7 @@
 Welcome to the VMod wiki!
 
+# ITS OUTDATED OLD AND BAD
+
 1. [Toolgun](https://github.com/SuperSpaceEye/VMod/wiki/Toolgun)
     * [Weld Mode](https://github.com/SuperSpaceEye/VMod/wiki/Weld-Mode)
     * [Rope Mode](https://github.com/SuperSpaceEye/VMod/wiki/Rope-Mode)
