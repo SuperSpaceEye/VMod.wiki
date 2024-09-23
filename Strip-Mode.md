@@ -1,1 +1,0 @@
-Strip Mode will remove **ALL** VMod constraints of the ship it lands on. Does not work on the world.
